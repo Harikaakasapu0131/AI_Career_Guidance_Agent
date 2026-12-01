@@ -1,0 +1,5 @@
+.env
+.venv/
+agenticai/
+__pycache__/
+credentials.json
